@@ -52,12 +52,12 @@ I'm **Zeina**, a Software & AI Engineering student at Minia National University.
 
 <div align="center">
 
-<a href="https://github.com/ZeinaWael/Book-Search-Engine-IR"><img src="./assets/p-ir.svg" width="410" alt="Book Search Engine"></a>
-<a href="https://github.com/ZeinaWael/ML-Model-Project"><img src="./assets/p-ml.svg" width="410" alt="Machine learning: regression and classification"></a>
-<a href="https://github.com/salmayasser-25/FlightBookingSystem"><img src="./assets/p-flight.svg" width="410" alt="Flight Booking System"></a>
-<a href="https://github.com/ZeinaWael/CineMax"><img src="./assets/p-cinemax.svg" width="410" alt="CineMax"></a>
-<a href="https://github.com/ZeinaWael/Maktabaty2"><img src="./assets/p-maktabaty.svg" width="410" alt="Maktabaty digital library"></a>
-<a href="https://github.com/ZeinaWael/health-link-system"><img src="./assets/p-health.svg" width="410" alt="Health-Link prototype"></a>
+<a href="https://github.com/ZeinaWael/Book-Search-Engine-IR"><img src="./assets/p-ir.svg" width="49%" alt="Book Search Engine"></a>
+<a href="https://github.com/ZeinaWael/ML-Model-Project"><img src="./assets/p-ml.svg" width="49%" alt="Machine learning: regression and classification"></a>
+<a href="https://github.com/salmayasser-25/FlightBookingSystem"><img src="./assets/p-flight.svg" width="49%" alt="Flight Booking System"></a>
+<a href="https://github.com/ZeinaWael/CineMax"><img src="./assets/p-cinemax.svg" width="49%" alt="CineMax"></a>
+<a href="https://github.com/ZeinaWael/Maktabaty2"><img src="./assets/p-maktabaty.svg" width="49%" alt="Maktabaty digital library"></a>
+<a href="https://github.com/ZeinaWael/health-link-system"><img src="./assets/p-health.svg" width="49%" alt="Health-Link prototype"></a>
 
 </div>
 
@@ -123,7 +123,7 @@ public sealed class Zeina : IStillLearning
 
 <a href="https://www.linkedin.com/in/zeina-wael-0a539634b"><img src="./assets/c-linkedin.svg" width="200" alt="LinkedIn"></a>
 <a href="mailto:Zeinawael1990@gmail.com"><img src="./assets/c-email.svg" width="200" alt="Email"></a>
-<a href="https://zeinawael.github.io/Portfolio"><img src="./assets/c-portfolio.svg" width="200" alt="Portfolio"></a>
+<a href="https://zeinawael.github.io/Zanzon/"><img src="./assets/c-portfolio.svg" width="200" alt="Portfolio"></a>
 
 <br><br>
 
